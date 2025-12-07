@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>陈明昊的生活记录</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background-color: #f8f8f8;
+            /* 新增背景图样式 */
+            background-image: url("image/开头背景.jpg"); /* 替换为你的背景图路径 */
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            /* 背景遮罩，提升文字可读性 */
+            position: relative;
+        }
+        /* 新增背景遮罩层 */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.85); /* 白色半透明遮罩，可调整透明度 */
+            z-index: -1;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            padding: 40px 0;
+            text-align: center;
+            position: relative;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+        header p {
+            color: #7f8c8d;
+            font-size: 1rem;
+        }
+        .nav {
+            background-color: rgba(255, 255, 255, 0.9); /* 导航栏半透明，增强层次感 */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        .nav a {
+            text-decoration: none;
+            color: #34495e;
+            font-size: 1.1rem;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        .nav a:hover {
+            color: #ffffff;
+            background-color: #3498db;
+        }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.9); /* 内容区半透明 */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.03);
+        }
+        .content p {
+            color: #555;
+            font-size: 1.05rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>陈明昊的生活记录</h1>
+            <p>简单生活，认真记录每一个瞬间</p>
+        </header>
+        
+        <nav class="nav">
+            <ul>
+                <li><a href="web/Untitled-4.html">我的个人空间</a></li>
+                <li><a href="web/Untitled-5.html">我的兴趣小世界</a></li>
+                <li><a href="web/Untitled-2.html">我的学校</a></li>
+                <li><a href="web/Untitled-3.html">我的家乡</a></li>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <p>这里记录我的日常生活、点滴感悟，于平凡中发现美好，于琐碎中留存温暖。</p>
+        </div>
+    </div>
+</body>
+</html>
